@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cards de Estudo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Cards de Estudo</h1>
+        <p id="advice" class="advice">Carregando conselho...</p>
+      </header>
+
+      <section class="form-section">
+        <form id="card-form" class="card-form">
+          <label>
+            Tópico
+            <input id="topic" name="topic" type="text" required />
+          </label>
+
+          <label>
+            Descrição
+            <textarea id="description" name="description" rows="4" required></textarea>
+          </label>
+
+          <button id="add-btn" type="submit">Adicionar Card</button>
+        </form>
+      </section>
+
+      <section class="cards-section">
+        <div class="cards-container" id="cards-container"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

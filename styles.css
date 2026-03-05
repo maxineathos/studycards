@@ -1,0 +1,121 @@
+/* Reset CSS personalizado */
+/* Box sizing and remove default margins/paddings */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f6f8fb;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 24px;
+}
+
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 18px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.advice {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.form-section {
+  margin: 12px 0 20px 0;
+}
+
+.card-form {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.card-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 220px;
+  flex: 1 1 220px;
+}
+
+.card-form input,
+.card-form textarea {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  resize: vertical;
+}
+
+.card-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  min-width: 140px;
+}
+
+.cards-section {
+  margin-top: 8px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 14px;
+  border-radius: 8px;
+  width: 260px;
+  margin: 0; /* spacing is handled by gap on the flex container */
+  box-shadow: 0 1px 2px rgba(15,23,42,0.04);
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.card small {
+  display: block;
+  margin-top: 10px;
+  color: #6b7280;
+}
+
+@media (max-width: 560px) {
+  .card-form { gap: 8px; }
+  .card { width: 100%; }
+}
